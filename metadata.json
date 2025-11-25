@@ -1,0 +1,5 @@
+{
+  "name": "CrimsonEdit AI",
+  "description": "A minimal, red-and-black themed chat application powered by Gemini 2.5. Supports text chat, code generation, image analysis, image generation, and image editing.",
+  "requestFramePermissions": []
+}
